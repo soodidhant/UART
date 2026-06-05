@@ -1,0 +1,20 @@
+# Simulation artifacts
+*.vcd
+*.wlf
+*.ucdb
+work/
+transcript
+vsim.wlf
+
+# Questa / ModelSim
+modelsim.ini
+*.mpf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
+*~
